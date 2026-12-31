@@ -1,0 +1,29 @@
+{
+    "companyName": "DefaultCompany",
+    "productName": "Aircraft Nationality and Registration Marks",
+    "webGLTemplate": "PROJECT:Custom",
+    "splashShow": true,
+    "splashUnityLogo": false,
+    "splashBackground": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+    },
+    "logoPaths": [
+        "Assets/New_Ui/map/MH Cockpit_TM.png"
+    ],
+    "logoDurations": [
+        2.0
+    ],
+    "androidSplash": "",
+    "vrSplash": "",
+    "androidSplashScale": 0,
+    "androidFullscreen": 1,
+    "scenes": [
+        "Assets/Scenes/AIRCRAFT NATIONALITY AND REGISTRATION MARKS.unity"
+    ],
+    "scenesEnabled": [
+        true
+    ]
+}

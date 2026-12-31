@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d01fd2d64a9249049aaa77d5c12a82fe, type: 3}
+  m_Name: Evaluation_8
+  m_EditorClassIdentifier: Assembly-CSharp::MCQQuestionData
+  questionText: 'On an aircraft with two vertical tails, the marks on the tail go
+    on:'
+  referenceImage: {fileID: 0}
+  options:
+  - The inner faces of both fins
+  - The outboard sides of the outer fins
+  - One side of the left fin only
+  - Both sides of both fins
+  correctOptionIndex: 1
+  explanationText: '
+
+    With multiple vertical tail surfaces, the marks appear
+    on the outboard sides of the outer surfaces.'
+  perOptionWrongExplanation:
+  - '
+
+    With multiple vertical tail surfaces, the marks appear on the outboard
+    sides of the outer surfaces.'
+  - 
+  - '
+
+    With multiple vertical tail surfaces, the marks appear on the outboard
+    sides of the outer surfaces.'
+  - '
+
+    With multiple vertical tail surfaces, the marks appear on the outboard
+    sides of the outer surfaces.'

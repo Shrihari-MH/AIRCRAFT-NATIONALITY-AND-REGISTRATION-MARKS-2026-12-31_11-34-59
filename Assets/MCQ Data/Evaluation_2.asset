@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d01fd2d64a9249049aaa77d5c12a82fe, type: 3}
+  m_Name: Evaluation_2
+  m_EditorClassIdentifier: Assembly-CSharp::MCQQuestionData
+  questionText: 'An aircraft on the Indian register is sold to an operator in Singapore.
+    It may be: '
+  referenceImage: {fileID: 0}
+  options:
+  - Registered in both States for the transfer period
+  - Registered in Singapore only after it leaves the Indian register
+  - Registered in Singapore and keep VT marks
+  - Registered with ICAO as well as India
+  correctOptionIndex: 1
+  explanationText: '
+
+    Article 18: an aircraft cannot be validly registered in
+    more than one State, but
+
+    registration can be transferred.'
+  perOptionWrongExplanation:
+  - '
+
+    Article 18: an aircraft cannot be validly registered in more than one
+    State, but
+
+    registration can be transferred.'
+  - 
+  - '
+
+    Article 18: an aircraft cannot be validly registered in more than one
+    State, but
+
+    registration can be transferred.'
+  - '
+
+    Article 18: an aircraft cannot be validly registered in more than one
+    State, but
+
+    registration can be transferred.'
